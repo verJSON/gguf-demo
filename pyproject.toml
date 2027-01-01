@@ -31,7 +31,7 @@ dependencies = [
   # Document processing
   "pypdf==6.16.1",
   "pdfplumber==0.11.10",
-  "nltk==3.10.3",
+  "nltk==3.10.4",
   # Parses the arXiv Atom feed. Declared directly rather than relied on through nltk:
   # scripts/01_download_papers.py imports it, and a direct import needs a direct
   # dependency or the next transitive change removes it silently.
